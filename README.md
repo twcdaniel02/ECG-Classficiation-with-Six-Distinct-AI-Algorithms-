@@ -1,0 +1,1 @@
+Six distinct AI algorithms, CNN, KNN, RNN, WGAN, SVM and Random Forests have been used in identifying which algorithms able to increase the chances in achieving the most performance metrics in classifying the ECG signals
